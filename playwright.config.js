@@ -29,7 +29,6 @@ export default defineConfig({
   use: {
  
     trace: 'on-first-retry',
-    headless: 'true',
   },
 
   /* Configure projects for major browsers */
