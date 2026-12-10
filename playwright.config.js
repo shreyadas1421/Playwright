@@ -29,7 +29,8 @@ export default defineConfig({
   use: {
  
     trace: 'on-first-retry',
-    headless: 'true',
+    baseURL: 'https://eventhub.rahulshettyacademy.com',
+    
   },
 
   /* Configure projects for major browsers */
