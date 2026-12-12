@@ -1,6 +1,6 @@
 m
 const { defineConfig, devices } = require('@playwright/test');
-odule.exports = defineConfig({
+module.exports = defineConfig({
   testDir: './tests',
   retries: 1,
   use: {

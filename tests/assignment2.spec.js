@@ -15,10 +15,12 @@ test('built-in page fixture', async ({ page, browser }) =>
 
     const context= await browser.newContext();
     const page1= await context.newPage();
-    await page1.goto('/https://eventhub.rahulshettyacademy.com');
+    await page1.goto('https://eventhub.rahulshettyacademy.com/login');
+    await expect(page).toHaveTitle(/EventHub/);
     await expect (page1.getByRole('heading', { name: 'Sign in to EventHub' })).toBeVisible();
-    await page1.pause();
-    await page1.close();
+    await expect(page1.getByPlaceholder('you@email.com')).toHaveValue('');
+    //await page1.pause();
+    await context.close()
 });
 
 
